@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ulasan Mendalam Jasa Data Warehouse — Nazwa Aulia Putri</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+</head>
+<body class="bg-stone-50 text-stone-900 antialiased selection:bg-orange-100 selection:text-orange-900">
+
+  <header class="border-b border-stone-200 bg-white/90 backdrop-blur-md sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#top" class="font-semibold tracking-tight text-stone-900 flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-orange-600"></span>
+        Data Warehouse
+      </a>
+      <nav class="hidden sm:flex items-center gap-6 text-sm text-stone-600">
+        <a href="#ringkasan" class="hover:text-orange-600 transition-colors">Tabel Perbandingan</a>
+        <a href="#ulasan" class="hover:text-orange-600 transition-colors">Ulasan Mendalam</a>
+        <a href="#kesimpulan" class="hover:text-orange-600 transition-colors">Kesimpulan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-5xl mx-auto px-6 py-14 sm:py-20">
+    <section class="max-w-3xl mb-16">
+      <p class="text-xs font-semibold uppercase tracking-widest text-orange-600 mb-3">
+        Tugas Mata Kuliah Data Warehouse
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-stone-900 leading-tight mb-5">
+        Ulasan Mendalam 10 Layanan dan Tools Data Warehouse dengan Akses Gratis
+      </h1>
+      <p class="text-base text-stone-600 leading-relaxed mb-6">
+        Dokumen ini mengupas secara mendalam seperempat dari 41 daftar layanan yang diberikan (10 platform unik tanpa duplikasi), dengan fokus pada layanan yang menyediakan opsi <em>always-free tier</em>, lisensi <em>open-source</em>, maupun masa uji coba gratis (<em>free trial</em>) untuk kebutuhan pembelajaran dan evaluasi teknis. Pembahasan setiap platform mencakup arsitektur teknis, fitur utama, skema gratis, kelebihan, keterbatasan, hingga skenario penggunaan yang tepat.
+      </p>
+      <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-stone-500 pt-4 border-t border-stone-200">
+        <span><strong class="text-stone-800 font-medium">Penyusun:</strong> Nazwa Aulia Putri</span>
+        <span><strong class="text-stone-800 font-medium">Program Studi:</strong> S1 Teknik Informatika</span>
+        <span><strong class="text-stone-800 font-medium">Institusi:</strong> Universitas Muhammadiyah Banjarmasin</span>
+      </div>
+    </section>
+
+    <section id="ringkasan" class="mb-20 scroll-mt-24">
+      <div class="flex items-end justify-between mb-6">
+        <h2 class="text-xl font-semibold tracking-tight text-stone-900">Tabel Perbandingan</h2>
+        <span class="text-xs text-stone-500">10 Layanan Terpilih</span>
+      </div>
+      <div class="overflow-x-auto bg-white border border-stone-200 rounded-xl">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="border-b border-stone-200 bg-stone-50/80 text-stone-600">
+              <th class="py-3.5 px-4 font-medium w-10">No</th>
+              <th class="py-3.5 px-4 font-medium">Layanan</th>
+              <th class="py-3.5 px-4 font-medium">Peran / Kategori</th>
+              <th class="py-3.5 px-4 font-medium">Model Arsitektur</th>
+              <th class="py-3.5 px-4 font-medium">Akses Gratis</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-stone-100 text-stone-700">
+            <tr class="hover:bg-stone-50/60 transition-colors">
+              <td class="py-3 px-4 text-stone-400">1</td>
+              <td class="py-3 px-4 font-medium text-stone-900"><a href="#bigquery" class="hover:text-orange-600">Google BigQuery</a></td>
+              <td class="py-3 px-4">Cloud Data Warehouse</td>
+              <td class="py-3 px-4">Serverless, Columnar (Dremel)</td>
+              <td class="py-3 px-4"><span class="inline-block px-2 py-0.5 text-xs font-medium bg-orange-50 text-orange-700 rounded border border-orange-200/70">Always Free & Sandbox</span></td>
+            </tr>
+            <tr class="hover:bg-stone-50/60 transition-colors">
+              <td class="py-3 px-4 text-stone-400">2</td>
+              <td class="py-3 px-4 font-medium text-stone-900"><a href="#snowflake" class="hover:text-orange-600">Snowflake</a></td>
+              <td class="py-3 px-4">Cloud Data Warehouse</td>
+              <td class="py-3 px-4">Multi-Cluster Shared Data</td>
+              <td class="py-3 px-4"><span class="inline-block px-2 py-0.5 text-xs font-medium bg-stone-100 text-stone-700 rounded">Free Trial 30 Hari</span></td>
+            </tr>
+            <tr class="hover:bg-stone-50/60 transition-colors">
+              <td class="py-3 px-4 text-stone-400">3</td>
+              <td class="py-3 px-4 font-medium text-stone-900"><a href="#dbt" class="hover:text-orange-600">dbt (data build tool)</a></td>
+              <td class="py-3 px-4">Data Transformation (ELT)</td>
+              <td class="py-3 px-4">In-Warehouse SQL Runner</td>
+              <td class="py-3 px-4"><span class="inline-block px-2 py-0.5 text-xs font-medium bg-orange-50 text-orange-700 rounded border border-orange-200/70">Open-Source & Free Tier</span></td>
+            </tr>
+            <tr class="hover:bg-stone-50/60 transition-colors">
+              <td class="py-3 px-4 text-stone-400">4</td>
+              <td class="py-3 px-4 font-medium text-stone-900"><a href="#hive" class="hover:text-orange-600">Apache Hive</a></td>
+              <td class="py-3 px-4">Open-Source Warehouse</td>
+              <td class="py-3 px-4">Distributed (Hadoop/HDFS)</td>
+              <td class="py-3 px-4"><span class="inline-block px-2 py-0.5 text-xs font-medium bg-orange-50 text-orange-700 rounded border border-orange-200/70">Open-Source (Apache)</span></td>
+            </tr>
+            <tr class="hover:bg-stone-50/60 transition-colors">
+              <td class="py-3 px-4 text-stone-400">5</td>
+              <td class="py-3 px-4 font-medium text-stone-900"><a href="#redshift" class="hover:text-orange-600">Amazon Redshift</a></td>
+              <td class="py-3 px-4">Cloud Data Warehouse</td>
+              <td class="py-3 px-4">MPP, Columnar Storage</td>
+              <td class="py-3 px-4"><span class="inline-block px-2 py-0.5 text-xs font-medium bg-stone-100 text-stone-700 rounded">Free Trial Kredit</span></td>
+            </tr>
+            <tr class="hover:bg-stone-50/60 transition-colors">
+              <td class="py-3 px-4 text-stone-400">6</td>
+              <td class="py-3 px-4 font-medium text-stone-900"><a href="#oracle" class="hover:text-orange-600">Oracle Data Warehousing</a></td>
+              <td class="py-3 px-4">Cloud / Enterprise DW</td>
+              <td class="py-3 px-4">Autonomous Cloud Database</td>
+              <td class="py-3 px-4"><span class="inline-block px-2 py-0.5 text-xs font-medium bg-orange-50 text-orange-700 rounded border border-orange-200/70">Always Free Tier</span></td>
+            </tr>
+            <tr class="hover:bg-stone-50/60 transition-colors">
+              <td class="py-3 px-4 text-stone-400">7</td>
+              <td class="py-3 px-4 font-medium text-stone-900"><a href="#firebolt" class="hover:text-orange-600">Firebolt</a></td>
+              <td class="py-3 px-4">Cloud Data Warehouse</td>
+              <td class="py-3 px-4">Decoupled Elastic Compute</td>
+              <td class="py-3 px-4"><span class="inline-block px-2 py-0.5 text-xs font-medium bg-stone-100 text-stone-700 rounded">Free Tier / Trial</span></td>
+            </tr>
+            <tr class="hover:bg-stone-50/60 transition-colors">
+              <td class="py-3 px-4 text-stone-400">8</td>
+              <td class="py-3 px-4 font-medium text-stone-900"><a href="#census" class="hover:text-orange-600">Census</a></td>
+              <td class="py-3 px-4">Reverse ETL</td>
+              <td class="py-3 px-4">Warehouse-to-SaaS Sync</td>
+              <td class="py-3 px-4"><span class="inline-block px-2 py-0.5 text-xs font-medium bg-stone-100 text-stone-700 rounded">Free Tier Terbatas</span></td>
+            </tr>
+            <tr class="hover:bg-stone-50/60 transition-colors">
+              <td class="py-3 px-4 text-stone-400">9</td>
+              <td class="py-3 px-4 font-medium text-stone-900"><a href="#manageengine" class="hover:text-orange-600">ManageEngine Analytics Plus</a></td>
+              <td class="py-3 px-4">BI & Analytics</td>
+              <td class="py-3 px-4">Analytical Reporting Layer</td>
+              <td class="py-3 px-4"><span class="inline-block px-2 py-0.5 text-xs font-medium bg-stone-100 text-stone-700 rounded">Free Trial / Edisi Gratis</span></td>
+            </tr>
+            <tr class="hover:bg-stone-50/60 transition-colors">
+              <td class="py-3 px-4 text-stone-400">10</td>
+              <td class="py-3 px-4 font-medium text-stone-900"><a href="#upsolver" class="hover:text-orange-600">Upsolver</a></td>
+              <td class="py-3 px-4">Data Pipeline / Ingestion</td>
+              <td class="py-3 px-4">Declarative SQL Streaming</td>
+              <td class="py-3 px-4"><span class="inline-block px-2 py-0.5 text-xs font-medium bg-stone-100 text-stone-700 rounded">Free Tier / Trial</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="ulasan" class="scroll-mt-24">
+      <h2 class="text-xl font-semibold tracking-tight text-stone-900 mb-8">Ulasan Mendalam Per Layanan</h2>
+      <div class="space-y-8">
+
+        <article id="bigquery" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+            <h3 class="text-xl font-semibold text-stone-900">1. Google BigQuery</h3>
+            <span class="text-xs text-stone-500 font-mono">No. 2 & 6 pada daftar</span>
+          </div>
+          <p class="text-sm text-orange-700 font-medium mb-5">Cloud Data Warehouse (Serverless) &middot; Always Free Tier & Sandbox</p>
+          <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <p>
+              <strong>Arsitektur dan Cara Kerja:</strong> Google BigQuery merupakan layanan data warehouse terkelola penuh (<em>fully managed</em>) dan <em>serverless</em> di atas infrastruktur Google Cloud Platform. Di balik layar, BigQuery memisahkan lapisan penyimpanan (menggunakan sistem penyimpanan terdistribusi Colossus dalam format kolumnar Capacitor) dari mesin eksekusi kueri (Dremel). Karena sifatnya yang <em>serverless</em>, pengguna tidak perlu menyewa, mengonfigurasi, maupun menskalakan virtual machine secara manual; Google secara otomatis mengalokasikan ribuan worker CPU secara paralel untuk setiap kueri SQL yang dijalankan.
+            </p>
+            <p>
+              <strong>Fitur Utama dan Skema Gratis:</strong> BigQuery mendukung ANSI SQL standar, integrasi langsung dengan Google Cloud Storage, Google Sheets, dan Looker Studio, serta fitur <em>BigQuery ML</em> yang memungkinkan pembuatan model machine learning langsung menggunakan sintaks SQL. Untuk kebutuhan pembelajaran, Google menyediakan <strong>BigQuery Sandbox</strong> tanpa keharusan kartu kredit serta <em>Always Free Tier</em> dengan kuota pemrosesan kueri dan penyimpanan bulanan gratis (umumnya hingga 1 TB kueri dan 10 GB penyimpanan per bulan).
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-3">
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Kelebihan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Tanpa manajemen infrastruktur (<em>zero-ops</em>).</li>
+                  <li>Tersedia banyak dataset publik gratis untuk latihan SQL dan analisis.</li>
+                  <li>Performa sangat cepat untuk pemindaian data analitik berskala besar.</li>
+                </ul>
+              </div>
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Keterbatasan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Kurang optimal untuk transaksi operasional frekuensi tinggi (OLTP).</li>
+                  <li>Biaya bisa membengkak jika pengguna ceroboh memakai <code class="text-xs bg-stone-200/70 px-1 rounded">SELECT *</code> di mode berbayar.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="pt-1 text-sm">
+              <strong class="text-stone-900">Cocok Untuk:</strong> Mahasiswa, analis data, dan organisasi yang menginginkan eksplorasi analitik berskala besar dengan hambatan teknis awal yang sangat rendah.
+            </p>
+          </div>
+        </article>
+
+        <article id="snowflake" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+            <h3 class="text-xl font-semibold text-stone-900">2. Snowflake</h3>
+            <span class="text-xs text-stone-500 font-mono">No. 1 pada daftar</span>
+          </div>
+          <p class="text-sm text-orange-700 font-medium mb-5">Cloud Data Warehouse &middot; Free Trial 30 Hari</p>
+          <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <p>
+              <strong>Arsitektur dan Cara Kerja:</strong> Snowflake memelopori arsitektur <em>multi-cluster shared data</em> yang secara tegas memisahkan tiga lapisan: penyimpanan database terpusat, lapisan komputasi (<em>virtual warehouses</em>), dan layanan cloud (optimasi kueri, metadata, keamanan). Keunggulan arsitektur ini adalah banyak tim (misalnya tim ETL, tim BI, dan tim data science) dapat mengakses dataset yang sama secara bersamaan tanpa saling berebut sumber daya komputasi karena masing-masing dapat memakai <em>virtual warehouse</em> terpisah.
+            </p>
+            <p>
+              <strong>Fitur Utama dan Skema Gratis:</strong> Snowflake bersifat <em>cloud-agnostic</em> sehingga dapat berjalan di atas AWS, Google Cloud, maupun Microsoft Azure. Fitur unggulannya mencakup <em>Time Travel</em> (memungkinkan akses data di titik waktu sebelumnya hingga 90 hari pada edisi tertentu), <em>Zero-Copy Cloning</em> (menggandakan tabel atau database tanpa menggandakan biaya penyimpanan), serta dukungan data semi-terstruktur seperti JSON dan Parquet secara native. Akses gratis diberikan melalui <strong>Free Trial 30 hari</strong> lengkap dengan kredit uji coba.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-3">
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Kelebihan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Skalabilitas komputasi instan dan otomatis (<em>auto-suspend</em> & <em>auto-resume</em>).</li>
+                  <li>Fitur kolaborasi lintas cloud dan <em>data sharing</em> yang matang.</li>
+                  <li>Antarmuka web (Snowsight) sangat rapi dan mendukung visualisasi dasar.</li>
+                </ul>
+              </div>
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Keterbatasan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Tidak memiliki <em>Always Free Tier</em> permanen seperti BigQuery atau Oracle.</li>
+                  <li>Perhitungan biaya berbasis kredit komputasi memerlukan pemantauan ketat di lingkungan produksi.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="pt-1 text-sm">
+              <strong class="text-stone-900">Cocok Untuk:</strong> Perusahaan menengah hingga besar yang memiliki banyak tim data konkuren dan membutuhkan fleksibilitas lintas penyedia cloud.
+            </p>
+          </div>
+        </article>
+
+        <article id="dbt" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+            <h3 class="text-xl font-semibold text-stone-900">3. dbt (data build tool)</h3>
+            <span class="text-xs text-stone-500 font-mono">No. 4 pada daftar</span>
+          </div>
+          <p class="text-sm text-orange-700 font-medium mb-5">Data Transformation Tool (ELT) &middot; Open-Source (dbt Core) & Free Developer Tier</p>
+          <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <p>
+              <strong>Arsitektur dan Cara Kerja:</strong> Berbeda dari BigQuery atau Snowflake, dbt bukanlah tempat menyimpan data melainkan alat transformasi data yang berjalan di atas data warehouse (menangani huruf <strong>T</strong> dalam alur <em>Extract, Load, Transform</em>). Pengembang data menulis kueri SQL <code class="text-xs bg-stone-100 px-1.5 py-0.5 rounded">SELECT</code> yang dipadukan dengan sintaks templating Jinja; dbt kemudian mengompilasinya menjadi perintah DDL/DML dan menjalankannya langsung menggunakan tenaga komputasi data warehouse tujuan.
+            </p>
+            <p>
+              <strong>Fitur Utama dan Skema Gratis:</strong> dbt membawa praktik rekayasa perangkat lunak ke dunia analisis data: manajemen versi dengan Git, modularitas kode, pembuatan graf dependensi otomatis (<em>lineage graph</em>), dokumentasi situs web statis otomatis, serta pengujian kualitas data (seperti memastikan tidak ada nilai <em>null</em> atau duplikat pada <em>primary key</em>). <strong>dbt Core</strong> sepenuhnya <em>open-source</em> dan gratis diinstal via CLI lokal, sementara <strong>dbt Cloud</strong> menyediakan paket <em>Developer</em> gratis untuk penggunaan individu.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-3">
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Kelebihan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Mengurangi ketergantungan pada skrip SQL manual yang sulit dirawat.</li>
+                  <li>Komunitas besar dan kompatibel dengan hampir semua warehouse modern.</li>
+                  <li>Mempermudah pelacakan asal-usul data (<em>data lineage</em>).</li>
+                </ul>
+              </div>
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Keterbatasan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Tidak bisa berdiri sendiri; wajib terhubung ke database atau data warehouse lain.</li>
+                  <li>Tidak menangani proses penarikan data mentah (<em>Extract & Load</em>).</li>
+                </ul>
+              </div>
+            </div>
+            <p class="pt-1 text-sm">
+              <strong class="text-stone-900">Cocok Untuk:</strong> Tim <em>analytics engineering</em> yang sudah memiliki data warehouse (BigQuery, Snowflake, Redshift) dan ingin menstandarkan logika transformasi data.
+            </p>
+          </div>
+        </article>
+
+        <article id="hive" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+            <h3 class="text-xl font-semibold text-stone-900">4. Apache Hive</h3>
+            <span class="text-xs text-stone-500 font-mono">No. 9 pada daftar</span>
+          </div>
+          <p class="text-sm text-orange-700 font-medium mb-5">Open-Source Data Warehouse &middot; Lisensi Apache (100% Gratis)</p>
+          <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <p>
+              <strong>Arsitektur dan Cara Kerja:</strong> Apache Hive adalah perangkat lunak data warehouse <em>open-source</em> yang dibangun di atas ekosistem Apache Hadoop (HDFS). Awalnya dikembangkan oleh tim Facebook untuk memudahkan analis yang terbiasa dengan SQL agar tidak perlu menulis kode Java MapReduce yang rumit. Hive menyediakan abstraksi skema tabel di atas file mentah terdistribusi dan menerjemahkan kueri HiveQL menjadi tugas pemrosesan batch pada mesin seperti MapReduce, Tez, atau Apache Spark.
+            </p>
+            <p>
+              <strong>Fitur Utama dan Skema Gratis:</strong> Karena berlisensi Apache 2.0, Apache Hive sepenuhnya gratis tanpa biaya lisensi maupun batas waktu penggunaan. Komponen penting di dalamnya adalah <em>Hive Metastore</em> yang menyimpan metadata tabel dan partisi, yang hingga kini masih banyak digunakan sebagai katalog bersama oleh engine modern seperti Trino, Presto, dan Spark.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-3">
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Kelebihan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Gratis sepenuhnya dan bisa dijalankan di server lokal (<em>on-premise</em>) maupun cloud.</li>
+                  <li>Sangat stabil untuk pemrosesan data <em>batch</em> berskala petabyte.</li>
+                  <li>Penting secara akademis untuk memahami fondasi arsitektur <em>big data</em>.</li>
+                </ul>
+              </div>
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Keterbatasan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Latensi tinggi; tidak cocok untuk kueri interaktif atau <em>real-time</em>.</li>
+                  <li>Instalasi dan pemeliharaan klaster Hadoop cukup kompleks dibandingkan layanan cloud modern.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="pt-1 text-sm">
+              <strong class="text-stone-900">Cocok Untuk:</strong> Pembelajaran konsep <em>distributed computing</em>, riset akademik, atau perusahaan dengan infrastruktur Hadoop <em>on-premise</em> yang sudah berjalan.
+            </p>
+          </div>
+        </article>
+
+        <article id="redshift" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+            <h3 class="text-xl font-semibold text-stone-900">5. Amazon Redshift</h3>
+            <span class="text-xs text-stone-500 font-mono">No. 3 pada daftar</span>
+          </div>
+          <p class="text-sm text-orange-700 font-medium mb-5">Cloud Data Warehouse (AWS) &middot; Free Trial Kredit</p>
+          <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <p>
+              <strong>Arsitektur dan Cara Kerja:</strong> Amazon Redshift menggunakan arsitektur <em>Massively Parallel Processing</em> (MPP) berbasis klaster yang terdiri dari satu <em>leader node</em> (mengatur koneksi klien dan rencana eksekusi kueri) dan beberapa <em>compute node</em> (menyimpan data secara kolumnar dan mengeksekusi kueri secara paralel). Saat ini AWS juga menyediakan varian <strong>Redshift Serverless</strong> yang meniadakan kebutuhan pengelolaan ukuran klaster manual.
+            </p>
+            <p>
+              <strong>Fitur Utama dan Skema Gratis:</strong> Nilai jual terbesar Redshift adalah integrasi eratnya dengan ekosistem Amazon Web Services. Melalui fitur <em>Redshift Spectrum</em>, pengguna dapat langsung menjalankan kueri SQL terhadap data mentah di Amazon S3 tanpa harus memuatnya ke penyimpanan Redshift terlebih dahulu. AWS menyediakan kredit uji coba gratis untuk mencoba Redshift Serverless maupun program <em>free trial</em> untuk node kecil bagi pengguna baru.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-3">
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Kelebihan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Integrasi mulus dengan S3, AWS Glue, Lambda, dan QuickSight.</li>
+                  <li>Harga sangat kompetitif untuk beban kerja besar jika menggunakan <em>Reserved Instances</em>.</li>
+                  <li>Kompatibel dengan ekosistem driver PostgreSQL.</li>
+                </ul>
+              </div>
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Keterbatasan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Mode provisioned tradisional membutuhkan perhatian pada <em>distribution key</em> dan <em>sort key</em>.</li>
+                  <li>Kurva belajar lebih curam karena konfigurasi keamanan jaringan (VPC & IAM) khas AWS.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="pt-1 text-sm">
+              <strong class="text-stone-900">Cocok Untuk:</strong> Organisasi yang seluruh infrastruktur aplikasinya sudah berada di dalam ekosistem Amazon Web Services.
+            </p>
+          </div>
+        </article>
+
+        <article id="oracle" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+            <h3 class="text-xl font-semibold text-stone-900">6. Oracle Data Warehousing</h3>
+            <span class="text-xs text-stone-500 font-mono">No. 7 pada daftar</span>
+          </div>
+          <p class="text-sm text-orange-700 font-medium mb-5">Cloud / Enterprise Data Warehouse &middot; Oracle Cloud Always Free Tier</p>
+          <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <p>
+              <strong>Arsitektur dan Cara Kerja:</strong> Oracle memiliki sejarah panjang di sektor enterprise, perbankan, dan pemerintahan. Melalui layanan modernnya, <strong>Oracle Autonomous Data Warehouse (ADW)</strong> di atas Oracle Cloud Infrastructure (OCI), Oracle menggabungkan kekuatan database relasional dan kolumnar berkinerja tinggi dengan otomatisasi berbasis machine learning. Sistem mampu melakukan <em>self-driving</em> (penyetelan indeks otomatis), <em>self-securing</em> (enkripsi dan <em>patching</em> otomatis), serta <em>self-repairing</em>.
+            </p>
+            <p>
+              <strong>Fitur Utama dan Skema Gratis:</strong> Salah satu daya tarik utama bagi mahasiswa adalah <strong>Oracle Cloud Always Free Tier</strong>, yang memberikan akses jangka panjang ke database otonom (Autonomous Database) tanpa batas waktu kedaluwarsa seperti uji coba 30 hari. Di dalamnya sudah tersedia antarmuka berbasis web seperti SQL Developer Web, Oracle APEX (pengembangan aplikasi web low-code), serta dukungan data spasial dan grafik.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-3">
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Kelebihan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Paket Always Free sangat dermawan untuk belajar SQL enterprise dan PL/SQL.</li>
+                  <li>Standar keamanan, kepatuhan, dan keandalan tingkat korporat.</li>
+                  <li>Sudah menyertakan perkakas ETL dasar (Data Transforms) di antarmuka web.</li>
+                </ul>
+              </div>
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Keterbatasan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Proses verifikasi pendaftaran akun Oracle Cloud terkadang ketat.</li>
+                  <li>Ekosistem dan biaya lisensi komersial penuhnya cenderung mahal untuk startup kecil.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="pt-1 text-sm">
+              <strong class="text-stone-900">Cocok Untuk:</strong> Mahasiswa yang ingin mendalami ekosistem Oracle SQL serta institusi besar dengan tuntutan keamanan dan keandalan transaksi tinggi.
+            </p>
+          </div>
+        </article>
+
+        <article id="firebolt" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+            <h3 class="text-xl font-semibold text-stone-900">7. Firebolt</h3>
+            <span class="text-xs text-stone-500 font-mono">No. 25 pada daftar</span>
+          </div>
+          <p class="text-sm text-orange-700 font-medium mb-5">Cloud Data Warehouse Generasi Baru &middot; Free Tier / Kredit Uji Coba</p>
+          <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <p>
+              <strong>Arsitektur dan Cara Kerja:</strong> Firebolt adalah platform data warehouse cloud generasi baru yang dirancang khusus untuk mengatasi masalah latensi pada analitik modern. Sama seperti Snowflake, Firebolt memisahkan penyimpanan dan komputasi, namun menggunakan format penyimpanan berindeks khusus (<em>Triple-F</em>) yang sangat agresif mengompresi data serta menyortirnya dengan <em>sparse primary index</em>. Hal ini memungkinkan mesin hanya membaca potongan data sekecil mungkin dari penyimpanan saat kueri dieksekusi.
+            </p>
+            <p>
+              <strong>Fitur Utama dan Skema Gratis:</strong> Keunggulan utamanya adalah <em>sub-second analytics</em>, yakni kemampuan menjawab kueri kompleks di atas ratusan gigabyte hingga terabyte data dalam hitungan milidetik hingga di bawah satu detik, serta mendukung konkurensi pengguna yang tinggi. Firebolt menawarkan akses gratis/kredit uji coba agar pengembang dapat mencoba performa <em>engine</em> skala kecilnya.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-3">
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Kelebihan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Efisiensi CPU dan kecepatan eksekusi kueri yang sangat tinggi.</li>
+                  <li>Sangat cocok untuk dasbor analitik yang langsung menghadap pengguna akhir.</li>
+                  <li>Sintaks SQL bersih dan mendukung fungsi manipulasi array/JSON cepat.</li>
+                </ul>
+              </div>
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Keterbatasan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Ekosistem integrasi pihak ketiga belum seluas Snowflake atau BigQuery.</li>
+                  <li>Komunitas pengguna dan referensi tutorial berbahasa Indonesia masih relatif terbatas.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="pt-1 text-sm">
+              <strong class="text-stone-900">Cocok Untuk:</strong> Perusahaan teknologi atau aplikasi SaaS yang membangun fitur analitik <em>real-time</em> langsung di dalam produk mereka.
+            </p>
+          </div>
+        </article>
+
+        <article id="census" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+            <h3 class="text-xl font-semibold text-stone-900">8. Census</h3>
+            <span class="text-xs text-stone-500 font-mono">No. 17 pada daftar</span>
+          </div>
+          <p class="text-sm text-orange-700 font-medium mb-5">Reverse ETL (Operational Analytics) &middot; Free Tier Terbatas</p>
+          <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <p>
+              <strong>Arsitektur dan Cara Kerja:</strong> Jika ETL tradisional bertugas memindahkan data dari aplikasi operasional ke data warehouse, Census melakukan kebalikannya (<strong>Reverse ETL</strong>). Platform ini membaca tabel model data yang sudah bersih dari dalam data warehouse (seperti BigQuery, Snowflake, atau Redshift) melalui kueri SQL atau integrasi dbt, lalu menyinkronkannya secara terjadwal ke berbagai aplikasi bisnis operasional seperti Salesforce, HubSpot, Stripe, atau Slack.
+            </p>
+            <p>
+              <strong>Fitur Utama dan Skema Gratis:</strong> Census tidak menyimpan salinan data pengguna secara permanen (pendekatan <em>warehouse-native</em>), sehingga aspek keamanan tetap terpusat di data warehouse. Fitur pentingnya meliputi sinkronisasi inkremental, pemantauan error saat API tujuan bermasalah, serta antarmuka pemetaan kolom yang intuitif. Paket gratisnya mendukung kebutuhan sinkronisasi skala kecil untuk eksplorasi.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-3">
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Kelebihan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Menjembatani hasil olahan tim data agar langsung berdampak pada tim marketing dan sales.</li>
+                  <li>Menghilangkan kebutuhan menulis skrip integrasi API manual untuk setiap aplikasi SaaS.</li>
+                  <li>Terintegrasi dengan baik dengan dbt dan Git.</li>
+                </ul>
+              </div>
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Keterbatasan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Bukan platform penyimpanan data warehouse mandiri.</li>
+                  <li>Paket gratis memiliki batasan jumlah koneksi tujuan dan volume baris data.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="pt-1 text-sm">
+              <strong class="text-stone-900">Cocok Untuk:</strong> Tim data modern yang ingin menerapkan konsep <em>operational analytics</em> agar data warehouse tidak hanya berhenti menjadi laporan statis.
+            </p>
+          </div>
+        </article>
+
+        <article id="manageengine" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+            <h3 class="text-xl font-semibold text-stone-900">9. ManageEngine Analytics Plus</h3>
+            <span class="text-xs text-stone-500 font-mono">No. 34 pada daftar</span>
+          </div>
+          <p class="text-sm text-orange-700 font-medium mb-5">Business Intelligence & Analytics &middot; Free Trial / Edisi Gratis Terbatas</p>
+          <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <p>
+              <strong>Arsitektur dan Cara Kerja:</strong> ManageEngine Analytics Plus menempati lapisan penyajian dan intelijen bisnis (<em>BI & Reporting Layer</em>) di atas ekosistem data. Alat ini terhubung ke berbagai sumber data mulai dari spreadsheet, database relasional lokal (MySQL, PostgreSQL, SQL Server), hingga data warehouse cloud untuk menarik dan memodelkan metrik menjadi visualisasi grafis interaktif.
+            </p>
+            <p>
+              <strong>Fitur Utama dan Skema Gratis:</strong> Platform ini menonjolkan kemudahan pembuatan dasbor dengan antarmuka <em>drag-and-drop</em>, templat analitik siap pakai khusus untuk manajemen TI (<em>ITSM analytics</em>), deteksi anomali dasar, serta kemampuan berbagi laporan secara terjadwal. Tersedia masa uji coba gratis dan edisi gratis terbatas untuk kebutuhan pengguna individu maupun evaluasi tim kecil.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-3">
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Kelebihan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Mudah dioperasikan oleh pengguna non-teknis tanpa harus mahir pemrograman.</li>
+                  <li>Sangat kuat untuk analitik operasional TI dan pemantauan layanan (<em>helpdesk/SLA</em>).</li>
+                </ul>
+              </div>
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Keterbatasan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Bukan mesin penyimpanan data warehouse berskala petabyte.</li>
+                  <li>Pilihan kustomisasi visual belum sefleksibel alat BI khusus seperti Power BI atau Tableau.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="pt-1 text-sm">
+              <strong class="text-stone-900">Cocok Untuk:</strong> Tim manajemen TI dan manajer operasional yang membutuhkan pelaporan visual cepat dari berbagai sumber data internal.
+            </p>
+          </div>
+        </article>
+
+        <article id="upsolver" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+            <h3 class="text-xl font-semibold text-stone-900">10. Upsolver</h3>
+            <span class="text-xs text-stone-500 font-mono">No. 31 pada daftar</span>
+          </div>
+          <p class="text-sm text-orange-700 font-medium mb-5">Data Pipeline & Ingestion Otomatis &middot; Free Tier / Trial</p>
+          <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <p>
+              <strong>Arsitektur dan Cara Kerja:</strong> Upsolver berfokus pada lapisan hulu (<em>data ingestion & pipeline</em>), yakni bagaimana data mentah yang terus mengalir dari sumber seperti Apache Kafka, database operasional (melalui <em>Change Data Capture</em>), atau penyimpanan cloud (S3) dapat dimasukkan secara andal ke dalam data lake atau data warehouse. Pendekatannya menggunakan SQL deklaratif: pengguna cukup mendefinisikan hasil akhir tabel yang diinginkan, dan Upsolver mengotomatiskan orkestrasi, pemartisian file, serta optimasi format Apache Iceberg/Parquet di belakang layar.
+            </p>
+            <p>
+              <strong>Fitur Utama dan Skema Gratis:</strong> Fitur intinya meliputi penanganan perubahan skema otomatis (<em>schema evolution</em>), pemantauan kualitas data secara langsung di jalur pipa data, serta kemampuan mengolah data <em>streaming</em> maupun <em>batch</em> dalam satu alur kerja yang sama. Upsolver menyediakan opsi uji coba gratis/tier terbatas untuk mencoba pembuatan pipeline dasar.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-3">
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Kelebihan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Mengurangi kerumitan pengelolaan pipeline Spark atau skrip ETL manual.</li>
+                  <li>Otomatisasi kompaksi file kecil di data lake mempercepat performa kueri hilir.</li>
+                </ul>
+              </div>
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Keterbatasan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Fokus pada jalur pipa data, bukan platform analitik atau BI ujung-ke-ujung.</li>
+                  <li>Kurang diperlukan untuk proyek kecil yang datanya hanya berupa file CSV statis.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="pt-1 text-sm">
+              <strong class="text-stone-900">Cocok Untuk:</strong> Data engineer yang menangani arus data <em>streaming</em> bervolume besar menuju arsitektur <em>lakehouse</em> atau cloud data warehouse.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="kesimpulan" class="mt-20 pt-10 border-t border-stone-200 scroll-mt-24">
+      <h2 class="text-xl font-semibold tracking-tight text-stone-900 mb-4">Kesimpulan</h2>
+      <p class="text-sm sm:text-base text-stone-600 leading-relaxed mb-4">
+        Dari 10 layanan yang diulas, terlihat bahwa ekosistem data warehouse modern tidak lagi hanya terdiri dari satu perangkat lunak monolitik. Di lapisan penyimpanan dan komputasi inti, <strong>Google BigQuery</strong> dan <strong>Oracle Autonomous Data Warehouse</strong> menjadi pilihan paling praktis untuk pembelajaran jangka panjang karena ketersediaan <em>Always Free Tier</em>. Sementara itu, <strong>Snowflake</strong>, <strong>Amazon Redshift</strong>, dan <strong>Firebolt</strong> menawarkan variasi arsitektur cloud dengan kekuatan spesifik pada fleksibilitas lintas-cloud, integrasi AWS, serta kecepatan kueri.
+      </p>
+      <p class="text-sm sm:text-base text-stone-600 leading-relaxed">
+        Di luar inti penyimpanan, pemahaman mengenai <strong>Apache Hive</strong> tetap penting sebagai fondasi komputasi terdistribusi, sedangkan alat pendukung seperti <strong>Upsolver</strong> (<em>ingestion</em>), <strong>dbt</strong> (<em>transformation</em>), <strong>Census</strong> (<em>Reverse ETL</em>), dan <strong>ManageEngine Analytics Plus</strong> (<em>visualisasi BI</em>) menunjukkan bagaimana alur data di industri dirancang secara menyeluruh mulai dari sumber mentah hingga pengambilan keputusan bisnis.
+      </p>
+    </section>
+  </main>
+
+  <footer class="border-t border-stone-200 bg-white py-8 mt-12">
+    <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-stone-500">
+      <p>Nazwa Aulia Putri &middot; S1 Teknik Informatika</p>
+      <p>Universitas Muhammadiyah Banjarmasin &middot; 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>
