@@ -34,10 +34,10 @@
         Tugas Mata Kuliah Data Warehouse
       </p>
       <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-stone-900 leading-tight mb-5">
-        Ulasan Mendalam 10 Layanan dan Tools Data Warehouse dengan Akses Gratis
+        Ulasan Mendalam 11 Layanan dan Tools Data Warehouse dengan Akses Gratis
       </h1>
       <p class="text-base text-stone-600 leading-relaxed mb-6">
-        Dokumen ini mengulas 10 layanan unik dari 41 baris daftar yang diberikan (1/4 dari 41 adalah 10,25 setelah deduplikasi entri berulang seperti Google BigQuery, Oracle Warehouse Builder, Lightspun, dan QuerySurge), dengan fokus pada opsi <em>always-free tier</em>, lisensi <em>open-source</em>, maupun <em>free trial</em> untuk pembelajaran dan evaluasi teknis.
+        Dokumen ini mengulas 11 layanan unik dari 41 baris daftar yang diberikan (memenuhi pembulatan ke atas dari 1/4 &times; 41 = 10,25), dengan fokus pada opsi <em>always-free tier</em>, lisensi <em>open-source</em>, maupun <em>free trial</em> untuk pembelajaran dan evaluasi teknis.
       </p>
       <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-stone-500 pt-4 border-t border-stone-200">
         <span><strong class="text-stone-800 font-medium">Penyusun:</strong> Nazwa Aulia Putri</span>
@@ -50,7 +50,7 @@
     <section id="ringkasan" class="mb-20 scroll-mt-24">
       <div class="flex items-end justify-between mb-6">
         <h2 class="text-xl font-semibold tracking-tight text-stone-900">Tabel Perbandingan</h2>
-        <span class="text-xs text-stone-500">10 Layanan Terpilih</span>
+        <span class="text-xs text-stone-500">11 Layanan Terpilih</span>
       </div>
       <div class="overflow-x-auto bg-white border border-stone-200 rounded-xl">
         <table class="w-full text-left border-collapse text-sm">
@@ -184,6 +184,18 @@
               <td class="py-3 px-4">Declarative SQL Streaming</td>
               <td class="py-3 px-4"><span class="inline-block px-2 py-0.5 text-xs font-medium bg-stone-100 text-stone-700 rounded">Free Tier / Trial</span></td>
             </tr>
+            <tr class="hover:bg-stone-50/60 transition-colors">
+              <td class="py-3 px-4 text-stone-400">11</td>
+              <td class="py-3 px-4 font-medium text-stone-900">
+                <a href="#sapdwc" class="hover:text-orange-600 inline-flex items-center gap-2.5">
+                  <span class="w-6 h-6 rounded-md bg-orange-50 border border-orange-200/70 text-orange-700 text-[11px] font-bold flex items-center justify-center shrink-0">SAP</span>
+                  SAP Data Warehouse Cloud
+                </a>
+              </td>
+              <td class="py-3 px-4">Cloud Data Warehouse</td>
+              <td class="py-3 px-4">In-Memory / Cloud Fabric</td>
+              <td class="py-3 px-4"><span class="inline-block px-2 py-0.5 text-xs font-medium bg-stone-100 text-stone-700 rounded">Free Trial 30 Hari</span></td>
+            </tr>
           </tbody>
         </table>
       </div>
@@ -196,11 +208,7 @@
         <article id="bigquery" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
           <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-lg bg-orange-50 border border-orange-200/80 flex items-center justify-center shrink-0">
-                <svg viewBox="0 0 24 24" class="w-5 h-5 text-orange-600" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M12 3v18M5 8v8M19 6v12" stroke-linecap="round"/>
-                </svg>
-              </div>
+              <span class="w-9 h-9 rounded-lg bg-orange-50 border border-orange-200/80 text-orange-700 text-xs font-bold flex items-center justify-center shrink-0">BQ</span>
               <h3 class="text-xl font-semibold text-stone-900">1. Google BigQuery</h3>
             </div>
             <span class="text-xs text-stone-500 font-mono">No. 2 & 6 pada daftar</span>
@@ -239,11 +247,7 @@
         <article id="snowflake" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
           <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-lg bg-stone-100 border border-stone-200 flex items-center justify-center shrink-0">
-                <svg viewBox="0 0 24 24" class="w-5 h-5 text-stone-800" fill="none" stroke="currentColor" stroke-width="1.9">
-                  <path d="M12 2v20M4.93 7.5l14.14 9M19.07 7.5L4.93 16.5" stroke-linecap="round"/>
-                </svg>
-              </div>
+              <span class="w-9 h-9 rounded-lg bg-stone-100 border border-stone-200 text-stone-800 text-xs font-bold flex items-center justify-center shrink-0">SF</span>
               <h3 class="text-xl font-semibold text-stone-900">2. Snowflake</h3>
             </div>
             <span class="text-xs text-stone-500 font-mono">No. 1 pada daftar</span>
@@ -282,13 +286,7 @@
         <article id="dbt" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
           <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-lg bg-orange-50 border border-orange-200/80 flex items-center justify-center shrink-0">
-                <svg viewBox="0 0 24 24" class="w-5 h-5 text-orange-600" fill="none" stroke="currentColor" stroke-width="2">
-                  <rect x="4" y="4" width="6" height="6" rx="1"/>
-                  <rect x="14" y="10" width="6" height="6" rx="1"/>
-                  <path d="M10 7h4v6" stroke-linecap="round"/>
-                </svg>
-              </div>
+              <span class="w-9 h-9 rounded-lg bg-orange-50 border border-orange-200/80 text-orange-700 text-xs font-bold flex items-center justify-center shrink-0">dbt</span>
               <h3 class="text-xl font-semibold text-stone-900">3. dbt (data build tool)</h3>
             </div>
             <span class="text-xs text-stone-500 font-mono">No. 4 pada daftar</span>
@@ -327,11 +325,7 @@
         <article id="hive" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
           <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-lg bg-orange-50 border border-orange-200/80 flex items-center justify-center shrink-0">
-                <svg viewBox="0 0 24 24" class="w-5 h-5 text-orange-600" fill="none" stroke="currentColor" stroke-width="2">
-                  <polygon points="12 2 20 7 20 17 12 22 4 17 4 7"/>
-                </svg>
-              </div>
+              <span class="w-9 h-9 rounded-lg bg-orange-50 border border-orange-200/80 text-orange-700 text-xs font-bold flex items-center justify-center shrink-0">HV</span>
               <h3 class="text-xl font-semibold text-stone-900">4. Apache Hive</h3>
             </div>
             <span class="text-xs text-stone-500 font-mono">No. 9 pada daftar</span>
@@ -370,11 +364,7 @@
         <article id="redshift" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
           <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-lg bg-stone-100 border border-stone-200 flex items-center justify-center shrink-0">
-                <svg viewBox="0 0 24 24" class="w-5 h-5 text-stone-800" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M4 18V6l8 4 8-4v12l-8-4-8 4z" stroke-linejoin="round"/>
-                </svg>
-              </div>
+              <span class="w-9 h-9 rounded-lg bg-stone-100 border border-stone-200 text-stone-800 text-xs font-bold flex items-center justify-center shrink-0">RS</span>
               <h3 class="text-xl font-semibold text-stone-900">5. Amazon Redshift</h3>
             </div>
             <span class="text-xs text-stone-500 font-mono">No. 3 pada daftar</span>
@@ -413,11 +403,7 @@
         <article id="oracle" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
           <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-lg bg-orange-50 border border-orange-200/80 flex items-center justify-center shrink-0">
-                <svg viewBox="0 0 24 24" class="w-5 h-5 text-orange-600" fill="none" stroke="currentColor" stroke-width="2">
-                  <rect x="3" y="7" width="18" height="10" rx="5"/>
-                </svg>
-              </div>
+              <span class="w-9 h-9 rounded-lg bg-orange-50 border border-orange-200/80 text-orange-700 text-xs font-bold flex items-center justify-center shrink-0">OR</span>
               <h3 class="text-xl font-semibold text-stone-900">6. Oracle Data Warehousing</h3>
             </div>
             <span class="text-xs text-stone-500 font-mono">No. 7 pada daftar</span>
@@ -456,11 +442,7 @@
         <article id="firebolt" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
           <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-lg bg-stone-100 border border-stone-200 flex items-center justify-center shrink-0">
-                <svg viewBox="0 0 24 24" class="w-5 h-5 text-stone-800" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke-linejoin="round"/>
-                </svg>
-              </div>
+              <span class="w-9 h-9 rounded-lg bg-stone-100 border border-stone-200 text-stone-800 text-xs font-bold flex items-center justify-center shrink-0">FB</span>
               <h3 class="text-xl font-semibold text-stone-900">7. Firebolt</h3>
             </div>
             <span class="text-xs text-stone-500 font-mono">No. 25 pada daftar</span>
@@ -499,11 +481,7 @@
         <article id="census" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
           <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-lg bg-stone-100 border border-stone-200 flex items-center justify-center shrink-0">
-                <svg viewBox="0 0 24 24" class="w-5 h-5 text-stone-800" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M4 12h16M14 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </div>
+              <span class="w-9 h-9 rounded-lg bg-stone-100 border border-stone-200 text-stone-800 text-xs font-bold flex items-center justify-center shrink-0">CS</span>
               <h3 class="text-xl font-semibold text-stone-900">8. Census</h3>
             </div>
             <span class="text-xs text-stone-500 font-mono">No. 17 pada daftar</span>
@@ -542,11 +520,7 @@
         <article id="manageengine" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
           <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-lg bg-stone-100 border border-stone-200 flex items-center justify-center shrink-0">
-                <svg viewBox="0 0 24 24" class="w-5 h-5 text-stone-800" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M5 20V11M12 20V4M19 20v-7" stroke-linecap="round"/>
-                </svg>
-              </div>
+              <span class="w-9 h-9 rounded-lg bg-stone-100 border border-stone-200 text-stone-800 text-xs font-bold flex items-center justify-center shrink-0">ME</span>
               <h3 class="text-xl font-semibold text-stone-900">9. ManageEngine Analytics Plus</h3>
             </div>
             <span class="text-xs text-stone-500 font-mono">No. 34 pada daftar</span>
@@ -584,11 +558,7 @@
         <article id="upsolver" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
           <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-lg bg-stone-100 border border-stone-200 flex items-center justify-center shrink-0">
-                <svg viewBox="0 0 24 24" class="w-5 h-5 text-stone-800" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M12 19V5M6 11l6-6 6 6" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </div>
+              <span class="w-9 h-9 rounded-lg bg-stone-100 border border-stone-200 text-stone-800 text-xs font-bold flex items-center justify-center shrink-0">UP</span>
               <h3 class="text-xl font-semibold text-stone-900">10. Upsolver</h3>
             </div>
             <span class="text-xs text-stone-500 font-mono">No. 31 pada daftar</span>
@@ -623,13 +593,51 @@
           </div>
         </article>
 
+        <article id="sapdwc" class="bg-white border border-stone-200 rounded-xl p-6 sm:p-8 scroll-mt-24">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-lg bg-orange-50 border border-orange-200/80 text-orange-700 text-xs font-bold flex items-center justify-center shrink-0">SAP</span>
+              <h3 class="text-xl font-semibold text-stone-900">11. SAP Data Warehouse Cloud</h3>
+            </div>
+            <span class="text-xs text-stone-500 font-mono">No. 12 pada daftar</span>
+          </div>
+          <p class="text-sm text-orange-700 font-medium mb-5">Cloud Data Warehouse (Enterprise) &middot; Free Trial 30 Hari</p>
+          <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <p>
+              <strong>Arsitektur dan Cara Kerja:</strong> SAP Data Warehouse Cloud (yang kini berevolusi dalam ekosistem SAP Datasphere) merupakan layanan data warehouse berbasis cloud yang dirancang untuk menyatukan data dari sistem ERP/bisnis SAP maupun sumber non-SAP. Arsitekturnya mendukung pemodelan data terpadu, virtualisasi data (mengakses data sumber tanpa selalu menyalinnya), serta pemanfaatan komputasi <em>in-memory</em> khas SAP untuk mempercepat agregasi laporan keuangan dan operasional.
+            </p>
+            <p>
+              <strong>Fitur Utama dan Skema Gratis:</strong> Keunggulan utamanya terletak pada pelestarian konteks bisnis (<em>business semantics</em>) dari modul SAP sehingga tim analitik tidak perlu menerjemahkan ulang kode tabel mentah. Platform ini menyediakan <em>free trial</em> terbatas (umumnya 30 hari) untuk mengevaluasi ruang pemodelan SQL/grafis dan integrasi dasbor.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-3">
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Kelebihan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Integrasi paling natural bagi organisasi yang sudah memakai SAP ERP/S/4HANA.</li>
+                  <li>Mendukung <em>data federation</em> dan tata kelola data lintas domain.</li>
+                </ul>
+              </div>
+              <div class="bg-stone-50 border border-stone-200/80 rounded-lg p-4">
+                <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-800 mb-2">Keterbatasan</h4>
+                <ul class="list-disc list-inside space-y-1 text-sm text-stone-600">
+                  <li>Kurang umum dipakai untuk proyek mahasiswa mandiri atau startup kecil.</li>
+                  <li>Biaya lisensi enterprise dan kompleksitas tata kelola relatif tinggi.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="pt-1 text-sm">
+              <strong class="text-stone-900">Cocok Untuk:</strong> Perusahaan besar yang bergantung pada ekosistem SAP dan membutuhkan lapisan analitik terpusat.
+            </p>
+          </div>
+        </article>
+
       </div>
     </section>
 
     <section id="kesimpulan" class="mt-20 pt-10 border-t border-stone-200 scroll-mt-24">
       <h2 class="text-xl font-semibold tracking-tight text-stone-900 mb-4">Kesimpulan</h2>
       <p class="text-sm sm:text-base text-stone-600 leading-relaxed mb-4">
-        Dari 10 layanan yang diulas, ekosistem data warehouse modern terbagi atas lapisan penyimpanan/komputasi inti, transformasi, orkestrasi/ingestion, reverse ETL, serta BI. Untuk pembelajaran jangka panjang, <strong>Google BigQuery</strong> dan <strong>Oracle Autonomous Data Warehouse</strong> paling praktis karena ketersediaan <em>Always Free Tier</em>, sedangkan <strong>Snowflake</strong>, <strong>Amazon Redshift</strong>, dan <strong>Firebolt</strong> menonjol pada fleksibilitas lintas-cloud, integrasi AWS, serta latensi kueri.
+        Dari 11 layanan yang diulas, ekosistem data warehouse modern terbagi atas lapisan penyimpanan/komputasi inti, transformasi, orkestrasi/ingestion, reverse ETL, serta BI. Untuk pembelajaran jangka panjang, <strong>Google BigQuery</strong> dan <strong>Oracle Autonomous Data Warehouse</strong> paling praktis karena ketersediaan <em>Always Free Tier</em>, sedangkan <strong>Snowflake</strong>, <strong>Amazon Redshift</strong>, <strong>Firebolt</strong>, dan <strong>SAP Data Warehouse Cloud</strong> menonjol pada skenario cloud dan enterprise.
       </p>
       <p class="text-sm sm:text-base text-stone-600 leading-relaxed">
         Di luar inti penyimpanan, <strong>Apache Hive</strong> tetap relevan sebagai fondasi komputasi terdistribusi, sementara <strong>Upsolver</strong>, <strong>dbt</strong>, <strong>Census</strong>, dan <strong>ManageEngine Analytics Plus</strong> melengkapi alur data dari hulu ke hilir.
