@@ -157,6 +157,10 @@
           </div>
           <p class="text-sm text-orange-700 font-medium mb-5">Cloud Data Warehouse (Serverless) &middot; Always Free Tier & Sandbox</p>
           <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <figure class="my-4 border border-stone-200 rounded-lg overflow-hidden bg-stone-50">
+              <img src="assets/bigquery.jpg.png" alt="Visualisasi Google BigQuery" class="w-full h-auto max-h-80 object-contain mx-auto">
+              <figcaption class="px-4 py-2 bg-stone-50 border-t border-stone-200/70 text-xs text-stone-500">Ilustrasi Google BigQuery</figcaption>
+            </figure>
             <p>
               <strong>Arsitektur dan Cara Kerja:</strong> Google BigQuery merupakan layanan data warehouse terkelola penuh (<em>fully managed</em>) dan <em>serverless</em> di atas infrastruktur Google Cloud Platform. Di balik layar, BigQuery memisahkan lapisan penyimpanan (menggunakan sistem penyimpanan terdistribusi Colossus dalam format kolumnar Capacitor) dari mesin eksekusi kueri (Dremel). Karena sifatnya yang <em>serverless</em>, pengguna tidak perlu menyewa, mengonfigurasi, maupun menskalakan virtual machine secara manual; Google secara otomatis mengalokasikan ribuan worker CPU secara paralel untuk setiap kueri SQL yang dijalankan.
             </p>
@@ -193,6 +197,10 @@
           </div>
           <p class="text-sm text-orange-700 font-medium mb-5">Cloud Data Warehouse &middot; Free Trial 30 Hari</p>
           <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <figure class="my-4 border border-stone-200 rounded-lg overflow-hidden bg-stone-50">
+              <img src="assets/snowflake.jpg.webp" alt="Visualisasi Snowflake" class="w-full h-auto max-h-80 object-contain mx-auto">
+              <figcaption class="px-4 py-2 bg-stone-50 border-t border-stone-200/70 text-xs text-stone-500">Ilustrasi Snowflake</figcaption>
+            </figure>
             <p>
               <strong>Arsitektur dan Cara Kerja:</strong> Snowflake memelopori arsitektur <em>multi-cluster shared data</em> yang secara tegas memisahkan tiga lapisan: penyimpanan database terpusat, lapisan komputasi (<em>virtual warehouses</em>), dan layanan cloud (optimasi kueri, metadata, keamanan). Keunggulan arsitektur ini adalah banyak tim (misalnya tim ETL, tim BI, dan tim data science) dapat mengakses dataset yang sama secara bersamaan tanpa saling berebut sumber daya komputasi karena masing-masing dapat memakai <em>virtual warehouse</em> terpisah.
             </p>
@@ -229,6 +237,10 @@
           </div>
           <p class="text-sm text-orange-700 font-medium mb-5">Data Transformation Tool (ELT) &middot; Open-Source (dbt Core) & Free Developer Tier</p>
           <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <figure class="my-4 border border-stone-200 rounded-lg overflow-hidden bg-stone-50">
+              <img src="assets/dbt.jpg.png" alt="Visualisasi dbt" class="w-full h-auto max-h-80 object-contain mx-auto">
+              <figcaption class="px-4 py-2 bg-stone-50 border-t border-stone-200/70 text-xs text-stone-500">Ilustrasi dbt (data build tool)</figcaption>
+            </figure>
             <p>
               <strong>Arsitektur dan Cara Kerja:</strong> Berbeda dari BigQuery atau Snowflake, dbt bukanlah tempat menyimpan data melainkan alat transformasi data yang berjalan di atas data warehouse (menangani huruf <strong>T</strong> dalam alur <em>Extract, Load, Transform</em>). Pengembang data menulis kueri SQL <code class="text-xs bg-stone-100 px-1.5 py-0.5 rounded">SELECT</code> yang dipadukan dengan sintaks templating Jinja; dbt kemudian mengompilasinya menjadi perintah DDL/DML dan menjalankannya langsung menggunakan tenaga komputasi data warehouse tujuan.
             </p>
@@ -265,6 +277,10 @@
           </div>
           <p class="text-sm text-orange-700 font-medium mb-5">Open-Source Data Warehouse &middot; Lisensi Apache (100% Gratis)</p>
           <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <figure class="my-4 border border-stone-200 rounded-lg overflow-hidden bg-stone-50">
+              <img src="assets/hive.jpg.webp" alt="Visualisasi Apache Hive" class="w-full h-auto max-h-80 object-contain mx-auto">
+              <figcaption class="px-4 py-2 bg-stone-50 border-t border-stone-200/70 text-xs text-stone-500">Ilustrasi Apache Hive</figcaption>
+            </figure>
             <p>
               <strong>Arsitektur dan Cara Kerja:</strong> Apache Hive adalah perangkat lunak data warehouse <em>open-source</em> yang dibangun di atas ekosistem Apache Hadoop (HDFS). Awalnya dikembangkan oleh tim Facebook untuk memudahkan analis yang terbiasa dengan SQL agar tidak perlu menulis kode Java MapReduce yang rumit. Hive menyediakan abstraksi skema tabel di atas file mentah terdistribusi dan menerjemahkan kueri HiveQL menjadi tugas pemrosesan batch pada mesin seperti MapReduce, Tez, atau Apache Spark.
             </p>
@@ -301,6 +317,10 @@
           </div>
           <p class="text-sm text-orange-700 font-medium mb-5">Cloud Data Warehouse (AWS) &middot; Free Trial Kredit</p>
           <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <figure class="my-4 border border-stone-200 rounded-lg overflow-hidden bg-stone-50">
+              <img src="assets/redshift.jpg.png" alt="Visualisasi Amazon Redshift" class="w-full h-auto max-h-80 object-contain mx-auto">
+              <figcaption class="px-4 py-2 bg-stone-50 border-t border-stone-200/70 text-xs text-stone-500">Ilustrasi Amazon Redshift</figcaption>
+            </figure>
             <p>
               <strong>Arsitektur dan Cara Kerja:</strong> Amazon Redshift menggunakan arsitektur <em>Massively Parallel Processing</em> (MPP) berbasis klaster yang terdiri dari satu <em>leader node</em> (mengatur koneksi klien dan rencana eksekusi kueri) dan beberapa <em>compute node</em> (menyimpan data secara kolumnar dan mengeksekusi kueri secara paralel). Saat ini AWS juga menyediakan varian <strong>Redshift Serverless</strong> yang meniadakan kebutuhan pengelolaan ukuran klaster manual.
             </p>
@@ -337,6 +357,10 @@
           </div>
           <p class="text-sm text-orange-700 font-medium mb-5">Cloud / Enterprise Data Warehouse &middot; Oracle Cloud Always Free Tier</p>
           <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <figure class="my-4 border border-stone-200 rounded-lg overflow-hidden bg-stone-50">
+              <img src="assets/oracle.jpg.png" alt="Visualisasi Oracle Data Warehousing" class="w-full h-auto max-h-80 object-contain mx-auto">
+              <figcaption class="px-4 py-2 bg-stone-50 border-t border-stone-200/70 text-xs text-stone-500">Ilustrasi Oracle Data Warehousing</figcaption>
+            </figure>
             <p>
               <strong>Arsitektur dan Cara Kerja:</strong> Oracle memiliki sejarah panjang di sektor enterprise, perbankan, dan pemerintahan. Melalui layanan modernnya, <strong>Oracle Autonomous Data Warehouse (ADW)</strong> di atas Oracle Cloud Infrastructure (OCI), Oracle menggabungkan kekuatan database relasional dan kolumnar berkinerja tinggi dengan otomatisasi berbasis machine learning. Sistem mampu melakukan <em>self-driving</em> (penyetelan indeks otomatis), <em>self-securing</em> (enkripsi dan <em>patching</em> otomatis), serta <em>self-repairing</em>.
             </p>
@@ -373,6 +397,10 @@
           </div>
           <p class="text-sm text-orange-700 font-medium mb-5">Cloud Data Warehouse Generasi Baru &middot; Free Tier / Kredit Uji Coba</p>
           <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <figure class="my-4 border border-stone-200 rounded-lg overflow-hidden bg-stone-50">
+              <img src="assets/firebolt.jpg.jpeg" alt="Visualisasi Firebolt" class="w-full h-auto max-h-80 object-contain mx-auto">
+              <figcaption class="px-4 py-2 bg-stone-50 border-t border-stone-200/70 text-xs text-stone-500">Ilustrasi Firebolt</figcaption>
+            </figure>
             <p>
               <strong>Arsitektur dan Cara Kerja:</strong> Firebolt adalah platform data warehouse cloud generasi baru yang dirancang khusus untuk mengatasi masalah latensi pada analitik modern. Sama seperti Snowflake, Firebolt memisahkan penyimpanan dan komputasi, namun menggunakan format penyimpanan berindeks khusus (<em>Triple-F</em>) yang sangat agresif mengompresi data serta menyortirnya dengan <em>sparse primary index</em>. Hal ini memungkinkan mesin hanya membaca potongan data sekecil mungkin dari penyimpanan saat kueri dieksekusi.
             </p>
@@ -409,6 +437,10 @@
           </div>
           <p class="text-sm text-orange-700 font-medium mb-5">Reverse ETL (Operational Analytics) &middot; Free Tier Terbatas</p>
           <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <figure class="my-4 border border-stone-200 rounded-lg overflow-hidden bg-stone-50">
+              <img src="assets/census.jpg.jpeg" alt="Visualisasi Census" class="w-full h-auto max-h-80 object-contain mx-auto">
+              <figcaption class="px-4 py-2 bg-stone-50 border-t border-stone-200/70 text-xs text-stone-500">Ilustrasi Census</figcaption>
+            </figure>
             <p>
               <strong>Arsitektur dan Cara Kerja:</strong> Jika ETL tradisional bertugas memindahkan data dari aplikasi operasional ke data warehouse, Census melakukan kebalikannya (<strong>Reverse ETL</strong>). Platform ini membaca tabel model data yang sudah bersih dari dalam data warehouse (seperti BigQuery, Snowflake, atau Redshift) melalui kueri SQL atau integrasi dbt, lalu menyinkronkannya secara terjadwal ke berbagai aplikasi bisnis operasional seperti Salesforce, HubSpot, Stripe, atau Slack.
             </p>
@@ -445,6 +477,10 @@
           </div>
           <p class="text-sm text-orange-700 font-medium mb-5">Business Intelligence & Analytics &middot; Free Trial / Edisi Gratis Terbatas</p>
           <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <figure class="my-4 border border-stone-200 rounded-lg overflow-hidden bg-stone-50">
+              <img src="assets/manageengine.jpg.jpeg" alt="Visualisasi ManageEngine Analytics Plus" class="w-full h-auto max-h-80 object-contain mx-auto">
+              <figcaption class="px-4 py-2 bg-stone-50 border-t border-stone-200/70 text-xs text-stone-500">Ilustrasi ManageEngine Analytics Plus</figcaption>
+            </figure>
             <p>
               <strong>Arsitektur dan Cara Kerja:</strong> ManageEngine Analytics Plus menempati lapisan penyajian dan intelijen bisnis (<em>BI & Reporting Layer</em>) di atas ekosistem data. Alat ini terhubung ke berbagai sumber data mulai dari spreadsheet, database relasional lokal (MySQL, PostgreSQL, SQL Server), hingga data warehouse cloud untuk menarik dan memodelkan metrik menjadi visualisasi grafis interaktif.
             </p>
@@ -480,6 +516,10 @@
           </div>
           <p class="text-sm text-orange-700 font-medium mb-5">Data Pipeline & Ingestion Otomatis &middot; Free Tier / Trial</p>
           <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <figure class="my-4 border border-stone-200 rounded-lg overflow-hidden bg-stone-50">
+              <img src="assets/upsolver.jpg.jpeg" alt="Visualisasi Upsolver" class="w-full h-auto max-h-80 object-contain mx-auto">
+              <figcaption class="px-4 py-2 bg-stone-50 border-t border-stone-200/70 text-xs text-stone-500">Ilustrasi Upsolver</figcaption>
+            </figure>
             <p>
               <strong>Arsitektur dan Cara Kerja:</strong> Upsolver berfokus pada lapisan hulu (<em>data ingestion & pipeline</em>), yakni bagaimana data mentah yang terus mengalir dari sumber seperti Apache Kafka, database operasional (melalui <em>Change Data Capture</em>), atau penyimpanan cloud (S3) dapat dimasukkan secara andal ke dalam data lake atau data warehouse. Pendekatannya menggunakan SQL deklaratif: pengguna cukup mendefinisikan hasil akhir tabel yang diinginkan, dan Upsolver mengotomatiskan orkestrasi, pemartisian file, serta optimasi format Apache Iceberg/Parquet di belakang layar.
             </p>
@@ -515,6 +555,10 @@
           </div>
           <p class="text-sm text-orange-700 font-medium mb-5">Cloud Data Warehouse (Enterprise) &middot; Free Trial 30 Hari</p>
           <div class="space-y-4 text-sm sm:text-base text-stone-600 leading-relaxed">
+            <figure class="my-4 border border-stone-200 rounded-lg overflow-hidden bg-stone-50">
+              <img src="assets/sap.jpg.jpg" alt="Visualisasi SAP Data Warehouse Cloud" class="w-full h-auto max-h-80 object-contain mx-auto">
+              <figcaption class="px-4 py-2 bg-stone-50 border-t border-stone-200/70 text-xs text-stone-500">Ilustrasi SAP Data Warehouse Cloud</figcaption>
+            </figure>
             <p>
               <strong>Arsitektur dan Cara Kerja:</strong> SAP Data Warehouse Cloud (yang kini berevolusi dalam ekosistem SAP Datasphere) merupakan layanan data warehouse berbasis cloud yang dirancang untuk menyatukan data dari sistem ERP/bisnis SAP maupun sumber non-SAP. Arsitekturnya mendukung pemodelan data terpadu, virtualisasi data (mengakses data sumber tanpa selalu menyalinnya), serta pemanfaatan komputasi <em>in-memory</em> khas SAP untuk mempercepat agregasi laporan keuangan dan operasional.
             </p>
